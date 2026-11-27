@@ -3,6 +3,7 @@
     padding: 0;
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
 }
 
 html{
@@ -10,9 +11,12 @@ html{
 }
 
 .layout{
-    width: 45rem;
+    max-width: 640px;
     margin: 0 auto;
-    padding: 2rem;
+    padding: 24px 20px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    column-gap: 14px;
 }
 
 .top_header{
@@ -60,6 +64,32 @@ html{
     background: transparent;
     font-size: 16px;
     cursor: pointer;
+}
+
+.lenguage_box{
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.lenguage_select{
+    appearance: none;
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 16px 38px 16px 16px;
+    cursor: pointer;
+}
+
+.language_arrow {
+    position: absolute;
+    right: 14px;
+    font-size: 12px;
+    pointer-events: none;
 }
 
 .main_text{
