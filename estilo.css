@@ -10,7 +10,7 @@ html{
     font-size: 15px;
 }
 
-.layout{
+.layout {
     max-width: 640px;
     margin: 0 auto;
     padding: 24px 20px;
@@ -19,11 +19,17 @@ html{
     column-gap: 14px;
 }
 
-.top_header{
+/*Esto hace que todo ocupe el mismo espacio */
+.top_header,
+.layout_main,
+.layout_footer {
+    grid-column: 1 / -1;
+}
+
+.top_header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 2rem;
 }
 
 .brand_icon{
@@ -66,7 +72,7 @@ html{
     cursor: pointer;
 }
 
-.lenguage_box{
+.language_box{
     position: relative;
     display: flex;
     align-items: center;
@@ -74,7 +80,7 @@ html{
     border-radius: 10px;
 }
 
-.lenguage_select{
+.language_select{
     appearance: none;
     border: none;
     background: transparent;
@@ -97,10 +103,11 @@ html{
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
+    margin: 40px 0;
 }
 
 .text_title{
-    font-size: 2 rem;
+    font-size: 2rem;
     font-weight: 900;
     color: black;
 }
@@ -108,6 +115,7 @@ html{
 .text_button{
     width: 4rem;
     height: 4rem;
+    border: none;
     border-radius: 5rem;
     background-color: #4EA8DE;
     color: white;
@@ -115,12 +123,16 @@ html{
     display: flex;
     justify-content: center;
     align-items: center;
+    cursor: pointer;
 }
 
 .main_subtitulo{
+    display: flex;
+    gap: 1rem;
     margin-bottom: 2rem;
-    text-align: center;
+    align-items: center;
 }
+
 
 .texto_subtitulo{
     font-size: 1.2rem;
@@ -129,7 +141,7 @@ html{
 }
 
 
-.main_list{
+.lista_main{
     padding-left: 1.5rem;
     margin-bottom: 2.5rem;
 }
@@ -148,7 +160,10 @@ html{
 
 
 .main_synonyms{
-    margin-bottom: 1.5rem;
+    font-size: 15px;
+    font-weight: bold;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e5e5e5;
 }
 
 .synonyms_title{
@@ -165,4 +180,5 @@ html{
 .footer_text{
     color: gray;
     font-size: 0.85rem;
+    margin-top: 2rem;
 }
