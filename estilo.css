@@ -36,6 +36,32 @@ html{
     color: #2b5fd9;
 }
 
+.search_box{
+    display: flex;
+    align-items: center;
+    background: #f1f1f1;
+    border-radius: 10px;
+    padding: 0 18px;
+}
+
+.search_input{
+    flex: 1;
+    border: none;
+    background: transparent;
+    outline: none;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 0.5rem 0;
+}
+
+.search_button {
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    cursor: pointer;
+}
+
 .main_text{
     display: flex;
     flex-direction: row;
